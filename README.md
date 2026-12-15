@@ -18,3 +18,9 @@ python "Calculator/Advanced_Calculator.py"
 ```
 
 The Statistics program also needs NumPy (`pip install numpy`).
+
+The other programs run the same way, for example:
+
+```bash
+python "Encryption/Encryption key.py"
+```
