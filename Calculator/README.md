@@ -1,4 +1,4 @@
-# 🧮 Advanced Calculator
+# Advanced Calculator
 
 A text-menu calculator with two modes.
 
